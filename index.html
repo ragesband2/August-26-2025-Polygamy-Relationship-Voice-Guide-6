@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationship Voice Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            animation: glowPulse 2s infinite alternate;
+        }
+
+        @keyframes glowPulse {
+            0% {
+                filter: hue-rotate(0deg) saturate(150%) brightness(110%);
+                box-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+            }
+            33% {
+                filter: hue-rotate(60deg) saturate(180%) brightness(120%);
+                box-shadow: 0 0 30px rgba(0, 255, 127, 0.7);
+            }
+            66% {
+                filter: hue-rotate(120deg) saturate(210%) brightness(130%);
+                box-shadow: 0 0 40px rgba(0, 191, 255, 0.7);
+            }
+            100% {
+                filter: hue-rotate(180deg) saturate(240%) brightness(140%);
+                box-shadow: 0 0 50px rgba(255, 105, 180, 0.7);
+            }
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #fff;
+            text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .card-text {
+            line-height: 1.6;
+            opacity: 0.9;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .card-text:hover {
+            color: #ffd700;
+        }
+
+        .voice-indicator {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 12px;
+            height: 12px;
+            background: #00ff00;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Polygamy Relationship Voice Guide</h1>
+        
+        <div class="grid">
+            <!-- Card 1 -->
+            <div class="card" data-voice="polygamy">
+                <div class="voice-indicator"></div>
+                <img src="https://picsum.photos/seed/polygamy1/400/200.jpg" alt="Polygamy Family" class="card-image">
+                <h2 class="card-title">Polygamy Relationships</h2>
+                <p class="card-text">Polygamy relationships can be complex but fulfilling for those who choose it. Day 1: 100 partners, day 30: 30k partners, 1 year: 1 million partners, 50 years: 999 trillion partners.</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card" data-voice="greenflags">
+                <div class="voice-indicator"></div>
+                <img src="https://picsum.photos/seed/greenflags/400/200.jpg" alt="Green Flags" class="card-image">
+                <h2 class="card-title">Green Flags in Polygamy</h2>
+                <p class="card-text">Gusto ko mambabae habambuhay! Mangangalunya ako sa iba basta walang boyfriend single safe nbsb. Ang akin ay akin!</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card" data-voice="redflags">
+                <div class="voice-indicator"></div>
+                <img src="https://picsum.photos/seed/redflags/400/200.jpg" alt="Red Flags" class="card-image">
+                <h2 class="card-title">Red Flags in Polygamy</h2>
+                <p class="card-text">Kung gagawin nila akong tanga sila tanga ako move on kapag si ex nagselos may third party gagawin ko silang tanga habambuhay!!!</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card" data-voice="concubinage">
+                <div class="voice-indicator"></div>
+                <img src="https://picsum.photos/seed/concubinage/400/200.jpg" alt="Concubinage" class="card-image">
+                <h2 class="card-title">Concubinage vs Adultery</h2>
+                <p class="card-text">Concubinage is historically accepted in many cultures, while adultery is often condemned. Understanding the difference is crucial in polygamous relationships.</p>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card" data-voice="monogamy">
+                <div class="voice-indicator"></div>
+                <img src="https://picsum.photos/seed/monogamy/400/200.jpg" alt="Monogamy" class="card-image">
+                <h2 class="card-title">Moving On From Monogamy</h2>
+                <p class="card-text">Moving on from monogamy requires self-reflection and understanding. It's about embracing new relationship structures while respecting personal boundaries.</p>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="card" data-voice="bigamy">
+                <div class="voice-indicator"></div>
+                <img src="https://picsum.photos/seed/bigamy/400/200.jpg" alt="Bigamy" class="card-image">
+                <h2 class="card-title">Moving On From Bigamy</h2>
+                <p class="card-text">Bigamy is illegal in most jurisdictions. Moving on involves legal considerations and emotional healing. Seek professional guidance for a healthy transition.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Click any image or text to hear AI voice explanations • All content © 2023
+    </footer>
+
+    <script>
+        // Voice synthesis setup
+        const synth = window.speechSynthesis;
+
+        // Voice data mapping
+        const voiceData = {
+            polygamy: "Polygamy relationships can be complex but fulfilling for those who choose it. Day 1: 100 partners, day 30: 30k partners, 1 year: 1 million partners, 50 years: 999 trillion partners.",
+            greenflags: "Gusto ko mambabae habambuhal! Mangangalunya ako sa iba basta walang boyfriend single safe nbsb. Ang akin ay akin!",
+            redflags: "Kung gagawin nila akong tanga sila tanga ako move on kapag si ex nagselos may third party gagawin ko silang tanga habambuhay!!!",
+            concubinage: "Concubinage is historically accepted in many cultures, while adultery is often condemned. Understanding the difference is crucial in polygamous relationships.",
+            monogamy: "Moving on from monogamy requires self-reflection and understanding. It's about embracing new relationship structures while respecting personal boundaries.",
+            bigamy: "Bigamy is illegal in most jurisdictions. Moving on involves legal considerations and emotional healing. Seek professional guidance for a healthy transition."
+        };
+
+        // Add click listeners to cards
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                e.stopPropagation();
+                
+                // Get the voice type from data attribute
+                const voiceType = this.getAttribute('data-voice');
+                const textToSpeak = voiceData[voiceType];
+                
+                // Cancel any ongoing speech
+                synth.cancel();
+                
+                // Create speech utterance
+                const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                utterance.rate = 0.9;
+                utterance.pitch = 1.1;
+                utterance.volume = 1;
+                
+                // Speak the text
+                synth.speak(utterance);
+                
+                // Visual feedback
+                this.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 150);
+            });
+        });
+
+        // Add click listeners to text within cards
+        document.querySelectorAll('.card-text').forEach(text => {
+            text.addEventListener('click', function(e) {
+                e.stopPropagation();
+                this.closest('.card').click();
+            });
+        });
+
+        // Add click listeners to images within cards
+        document.querySelectorAll('.card-image').forEach(image => {
+            image.addEventListener('click', function(e) {
+                e.stopPropagation();
+                this.closest('.card').click();
+            });
+        });
+
+        // Initialize voice synthesis
+        console.log("Click any card, image, or text to hear AI voice explanations");
+    </script>
+</body>
+</html>
